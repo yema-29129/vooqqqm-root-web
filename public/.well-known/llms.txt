@@ -7,7 +7,7 @@
 - [信用卡与快捷支付限额解封专区](https://www.vooqqqm.com/categories/cards)
 - [香港熱門信用卡簽賬回贈對比計算器](https://www.vooqqqm.com/tools/hk-card-rebate-calculator)
 - [银行微信/支付宝/拼多多/美团限额与风控速查器](https://www.vooqqqm.com/tools/payment-limit-checker)
-- [全部 54 篇指南总目录](https://www.vooqqqm.com/guides/)
+- [全部 57 篇指南总目录](https://www.vooqqqm.com/guides/)
 - [羊毛助手实时银行优惠活动库](https://bank.vooqqqm.com/)
 
 ## 全站指南索引
@@ -23,6 +23,8 @@
 - [2026 香港及內地 Apple 官網買 iPhone / Mac 信用卡優惠攻略：高回贈刷卡、免息分期與 Gift Card 規則](https://www.vooqqqm.com/guides/apple-store-credit-card-offers-2026): 每年換新 iPhone、iPad 或 MacBook 動輒近萬元，刷哪張信用卡回贈最高？對比香港 Apple Store 刷 HSBC Red / 滙豐最紅購物優惠 / 渣打與內地國行官網 24 期免息分期方案。
 - [AEON 信用卡積分換領、建行(亞洲) eye 信用卡 5X 積分與富邦迎新回贈對比（2026年12月）](https://www.vooqqqm.com/guides/aeon-ccb-eye-fubon-hk-cards-comparison): 2026 年 12 月香港特色信用卡對比：AEON 信用卡積分換領與感謝日、建行(亞洲) eye 信用卡網購/拍卡 5X 積分、富邦信用卡迎新及日韓台簽賬回贈。
 - [中國工商銀行新加坡分行與華僑銀行（OCBC HK / SG）跨境賬戶科普：多幣種匯款、扣賬卡與管理費須知](https://www.vooqqqm.com/guides/icbc-singapore-ocbc-hk-crossborder-account-guide): 針對跨境工作、留學與多元貨幣儲蓄需求，客觀梳理中國工商銀行新加坡分行（ICBC Singapore）及華僑銀行香港/新加坡（OCBC）的個人多幣種賬戶結構、集團內同名快匯、扣賬卡使用與最低結餘管理費規則。
+- [滙豐「最紅自主獎賞」2026 分配攻略：5X 獎賞錢類別、SOGO 崇光感謝祭與 EveryMile / Visa Signature / Red 卡比較](https://www.vooqqqm.com/guides/hsbc-red-hot-autonomous-reward-sogo-everymile-guide): 拆解滙豐最紅自主獎賞 5X 額外獎賞錢的登記與類別分配，對比 HSBC Visa Signature、Red、EveryMile 與 Premier Mastercard，並核對 SOGO 崇光感謝祭及第三方 Apple Store Gift Card 迎新渠道的資格陷阱。
+- [香港 Mastercard 1% 海外回贈（mc1percentrebate）、恒生 enJoy 卡萬寧 95 折與中銀狂賞派 2026 登記攻略](https://www.vooqqqm.com/guides/hk-mastercard-1percent-rebate-hangseng-enjoy-boc-cheers-guide): 說明 mc1percentrebate 季度登記、外幣與跨境簽賬口徑及 DCC/CBF 成本，並用場景表比較恒生 enJoy、BOC Pay 狂賞派/狂賞飛、東亞冬日賞、壽司郎、小米香港與 AlipayHK 易乘碼優惠。
 - [信用卡境外消费返现规则全拆解：报名制、达标门槛、MCC 码与入账时间差怎么看？](https://www.vooqqqm.com/guides/overseas-credit-card-cashback-rules): 系统梳理银行信用卡境外消费返现的四大核心判定规则：先报名后消费机制、自然月与活动周期统计口径、交易日与记账日汇率时差，以及线上跨境商户与线下实体刷卡的分池计算逻辑。
 - [微信立减金与支付满减券实操指南：叠加规则、退款退券机制与常见领券渠道梳理](https://www.vooqqqm.com/guides/wechat-lijianjin-stacking-and-refund-guide): 详细解析银行微信立减金的卡包核销优先级、多张立减金能否合并使用、订单发生部分退款或全额取消时立减金是否退回，以及日常水电煤缴费、商超扫码的实用核销技巧。
 - [银联、Visa、Mastercard、运通四大卡组织跨境结算汇率与货币转换费避坑手册](https://www.vooqqqm.com/guides/card-networks-fx-and-dcc-fees-explained): 对比银联、Visa、万事达与美国运通在非美元地区（日元、欧元、港币、泰铢）的清算路径差异，详解 1.5% 货币转换费（FCC）的减免逻辑与全币种卡选卡要点。
@@ -38,6 +40,7 @@
 - [全新中国万事达卡（工商银行万事达借记卡、招商银行万事达卡）境内外一卡通用实测与返现指南](https://www.vooqqqm.com/guides/china-mastercard-icbc-debit-cmb-guide): 解析万事网联开业后推出的全新“中国万事达卡”双应用芯片技术：详解工商银行万事达借记卡（含热门卡面申领）与招商银行万事达信用卡在境内刷人民币、境外海淘免转费刷外币的实操体验。
 - [京东预售付定金与尾款能用中国银联/云闪付立减吗？大促合并付款与银行满减触发规则详解](https://www.vooqqqm.com/guides/jd-presale-deposit-unionpay-discount-rules): 解答双十一、618 与黑五网购高频疑问：“京东定金能用中国银联吗？京东支付选银联怎么触发银行满减？”讲清预售定金锁单机制、尾款合并凑单收银台通道差异与立减退差规则。
 - [特色联名卡与城商行权益盘点：农行车主/京东卡、广发周五遇八有礼、中信动卡空间、华夏与广州银行信用卡](https://www.vooqqqm.com/guides/popular-cobranded-and-regional-cards-guide): 梳理近期搜索热度较高的国内特色信用卡玩法：农业银行车主卡加油与京东 PLUS 联名卡、广发淘宝联名卡周五逢 8 活动、中信银行动卡空间 9 分享兑、华夏银行信用卡新户礼及广州银行信用卡粤港澳本地优惠。
+- [支付宝「百次立减」规则与网商银行福利金怎么领取（2026）：开通入口、每日使用次数限制与抵现方法](https://www.vooqqqm.com/guides/alipay-100x-discount-mybank-welfare-gold-guide): 直接解答支付宝百次立减怎么开通、活动次数怎么获取及每日限用规则，并说明网商银行福利金领取条件、1 万福利金抵 1 元的使用路径与不能直接提现的原因。
 - [跨境支付通与传统电汇跨境转账有什么不一样？到账时效、手续费与适用场景对比](https://www.vooqqqm.com/guides/cross-border-payment-connect-vs-wire-transfer): 详细对比内地与香港互联互通下的“跨境支付通”快速汇款机制与传统 SWIFT 银行电汇在填写信息、中转行手续费、到账速度及日常小额生活汇款场景上的核心差异。
 - [香港多貨幣扣賬卡比較與使用指南（2026）：滙豐藍獅子 / 中銀扣賬卡 12 幣種直扣與海外 ATM 免手續費](https://www.vooqqqm.com/guides/hk-multicurrency-debit-card-usage-guide): 2026 香港多貨幣扣賬卡比較：以滙豐藍獅子與中銀扣賬卡為例，拆解 12 幣種外幣賬戶直扣、餘額不足時的兌換順序、海外 ATM 取現費及手機 App 限額管理。
 - [香港银行个人账户日常维护与合规用卡须知：不动户管理、FPS 转账边界与常见风控预防](https://www.vooqqqm.com/guides/hk-bank-account-maintenance-and-compliance): 总结跨境持卡人维护香港个人银行账户的健康习惯：如何避免触发 12 至 24 个月休眠不动户冻结、快转（FPS）高频陌生往来的合规红线，以及证件与税务资料更新提醒。

@@ -14,7 +14,7 @@
     "/guides/feed.json": {
       "get": {
         "operationId": "getGuidesFeed",
-        "summary": "获取全部 54 篇指南与 5 款工具的结构化 JSON 索引",
+        "summary": "获取全部 57 篇指南与 5 款工具的结构化 JSON 索引",
         "responses": {
           "200": {
             "description": "JSON 指南列表"

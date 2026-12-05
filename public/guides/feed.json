@@ -3,7 +3,7 @@
   "url": "https://www.vooqqqm.com/",
   "companionDealsSite": "https://bank.vooqqqm.com/",
   "updatedAt": "2026-12-06",
-  "totalGuides": 54,
+  "totalGuides": 57,
   "tools": [
     {
       "name": "香港熱門信用卡簽賬回贈對比計算器",
@@ -367,6 +367,75 @@
       ]
     },
     {
+      "slug": "hsbc-red-hot-autonomous-reward-sogo-everymile-guide",
+      "url": "https://www.vooqqqm.com/guides/hsbc-red-hot-autonomous-reward-sogo-everymile-guide",
+      "category": "hk-cards",
+      "categoryName": "香港信用卡與回贈",
+      "title": "滙豐「最紅自主獎賞」2026 分配攻略：5X 獎賞錢類別、SOGO 崇光感謝祭與 EveryMile / Visa Signature / Red 卡比較",
+      "summary": "拆解滙豐最紅自主獎賞 5X 額外獎賞錢的登記與類別分配，對比 HSBC Visa Signature、Red、EveryMile 與 Premier Mastercard，並核對 SOGO 崇光感謝祭及第三方 Apple Store Gift Card 迎新渠道的資格陷阱。",
+      "keywords": [
+        "滙豐最紅自主獎賞",
+        "hsbc 最紅自主獎賞",
+        "最紅自主獎賞",
+        "hsbc sogo",
+        "sogo hsbc",
+        "trip.com everymile",
+        "trip.com hsbc premier",
+        "信用卡送apple store禮品卡"
+      ],
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-12-06",
+      "faqs": [
+        {
+          "question": "滙豐最紅自主獎賞可以同時選兩個 5X 類別嗎？",
+          "answer": "一般是把額外倍數集中分配到一個合資格類別，而不是每個類別同時享 5X；登記期、可更改次數及生效日期應以 Reward+ 顯示的當期條款為準。"
+        },
+        {
+          "question": "HSBC Red 或 EveryMile 還要登記最紅自主獎賞嗎？",
+          "answer": "通常不用。Red 已有合資格網購 4% 獎賞錢，EveryMile 以 HK$2 = 1 里等內建比率為核心，兩者一般不參與自主獎賞分配；如 App 出現個別定向推廣則按該頁條款處理。"
+        },
+        {
+          "question": "第三方送 Apple Store Gift Card 與滙豐官方迎新可以同時拿嗎？",
+          "answer": "有些指定渠道允許疊加，有些則會以渠道禮取代部分官方迎新。提交申請前應在同一頁核對新客定義、指定連結追蹤、達標簽賬、派發時間與『可否同享其他迎新』條款，並保留截圖及申請編號。"
+        }
+      ]
+    },
+    {
+      "slug": "hk-mastercard-1percent-rebate-hangseng-enjoy-boc-cheers-guide",
+      "url": "https://www.vooqqqm.com/guides/hk-mastercard-1percent-rebate-hangseng-enjoy-boc-cheers-guide",
+      "category": "hk-cards",
+      "categoryName": "香港信用卡與回贈",
+      "title": "香港 Mastercard 1% 海外回贈（mc1percentrebate）、恒生 enJoy 卡萬寧 95 折與中銀狂賞派 2026 登記攻略",
+      "summary": "說明 mc1percentrebate 季度登記、外幣與跨境簽賬口徑及 DCC/CBF 成本，並用場景表比較恒生 enJoy、BOC Pay 狂賞派/狂賞飛、東亞冬日賞、壽司郎、小米香港與 AlipayHK 易乘碼優惠。",
+      "keywords": [
+        "mc1percentrebate",
+        "萬 寧 enjoy 卡 95 折",
+        "enjoy card pizza hut",
+        "中銀狂賞派2026",
+        "東亞冬日賞",
+        "壽司郎信用卡優惠",
+        "alipayhk 乘車碼",
+        "mox 小米",
+        "小米 信用卡 優惠"
+      ],
+      "datePublished": "2026-11-16",
+      "dateModified": "2026-12-06",
+      "faqs": [
+        {
+          "question": "mc1percentrebate 登記一次是否全年有效？",
+          "answer": "通常不是。這類 Mastercard 額外回贈多按季度或指定推廣期開放登記，新一期應重新查看名額、合資格卡與上限，並保存每次登記成功記錄。"
+        },
+        {
+          "question": "恒生 enJoy 卡在萬寧何時 94 折或 95 折？",
+          "answer": "常見安排包括每月 1 號及 20 號 94 折、其他指定日子 95 折並配合 3X/4X yuu 積分，但日期、商品排除與門店範圍可能調整，結賬前應以恒生、萬寧及 yuu 當期頁面為準。"
+        },
+        {
+          "question": "AlipayHK 乘車碼綁信用卡一定免手續費並有回贈嗎？",
+          "answer": "不一定。港鐵、巴士等路線的支援卡種、綁卡服務費、優惠券、限次與回贈資格各自不同；付款前先在易乘碼的付款方式與券面確認實付及優惠。"
+        }
+      ]
+    },
+    {
       "slug": "overseas-credit-card-cashback-rules",
       "url": "https://www.vooqqqm.com/guides/overseas-credit-card-cashback-rules",
       "category": "cards",
@@ -719,10 +788,14 @@
         "招商银行万事达卡",
         "工商银行 借记卡",
         "工商银行借记卡卡面",
-        "全新中国万事达卡怎么用"
+        "全新中国万事达卡怎么用",
+        "中国银行万事达借记卡",
+        "招商银行万事达借记卡",
+        "农行万事达全球支付白金卡",
+        "京東 mastercard"
       ],
       "datePublished": "2026-10-12",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-06",
       "faqs": [
         {
           "question": "手头以前办的老款单标万事达信用卡会自动升级成境内能刷的新版吗？",
@@ -775,10 +848,14 @@
         "农业银行京东plus联名信用卡",
         "农业银行安邦车主信用卡",
         "广发淘宝联名信用卡金卡周五遇八有礼",
-        "餐饮消费券"
+        "餐饮消费券",
+        "民生山姆联名信用卡",
+        "全民生活",
+        "民生银行 手机银行",
+        "杭州银行办卡"
       ],
       "datePublished": "2026-10-27",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-06",
       "faqs": [
         {
           "question": "之前办的老联名卡（比如已停发的旧车主卡或旧淘宝卡）到期了怎么办？",
@@ -787,6 +864,40 @@
         {
           "question": "为了拿新户开卡礼办卡，怎么确认自己算不算“新客户”？",
           "answer": "各银行对新户定义略有差异：多数银行规定『从未持有过本行任何信用卡主卡，或名下所有本行信用卡销户已满 12 个月（部分银行为 6 个月或终身仅限一次）』方算新户，填表前看一眼活动底部的《新客户定义条款》最稳妥。"
+        }
+      ]
+    },
+    {
+      "slug": "alipay-100x-discount-mybank-welfare-gold-guide",
+      "url": "https://www.vooqqqm.com/guides/alipay-100x-discount-mybank-welfare-gold-guide",
+      "category": "cards",
+      "categoryName": "信用卡与支付攻略",
+      "title": "支付宝「百次立减」规则与网商银行福利金怎么领取（2026）：开通入口、每日使用次数限制与抵现方法",
+      "summary": "直接解答支付宝百次立减怎么开通、活动次数怎么获取及每日限用规则，并说明网商银行福利金领取条件、1 万福利金抵 1 元的使用路径与不能直接提现的原因。",
+      "keywords": [
+        "网商银行福利金怎么领取",
+        "网商银行福利金领取条件",
+        "支付宝百次立减规则",
+        "百次立减怎么参与",
+        "支付宝百次立减怎么开通",
+        "百次立减活动次数怎么获取",
+        "百日立减活动每日使用次数限制",
+        "微众银行 微信支付 备用金"
+      ],
+      "datePublished": "2026-11-18",
+      "dateModified": "2026-12-06",
+      "faqs": [
+        {
+          "question": "支付宝百次立减怎么开通？活动次数怎么获取？",
+          "answer": "从支付宝活动页或合作银行官方 App 的指定入口进入，绑定合资格借记卡并确认开通；次数一般来自首次报名、卡种资格或页面列明的任务。开通后以支付宝卡包显示的剩余次数、总额与到期日为准。"
+        },
+        {
+          "question": "百日立减活动每日使用次数限制是多少？",
+          "answer": "不同银行批次不完全相同，常见为每天限用 1—2 次，并同时受总次数、累计优惠上限、商户类型和有效期限制；付款前应打开券面规则确认当天剩余次数。"
+        },
+        {
+          "question": "网商银行福利金怎么领取、领取条件是什么，能直接提现吗？",
+          "answer": "进入支付宝里的网商银行小程序或网商银行 App 福利金专区，按当前账户页面完成合资格任务并在到期前手动领取。福利金常按 10,000 抵 1 元用于指定手续费或兑换券，不能直接提现到余额或银行卡。"
         }
       ]
     },
