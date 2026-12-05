@@ -47,20 +47,23 @@
         : "";
     }
   }
+  function syncSearchFromUrl() {
+    if (!searchInput) return;
+    var urlQ = new URLSearchParams(window.location.hash.replace(/^#/, "")).get("q") || new URLSearchParams(window.location.search).get("q");
+    searchInput.value = urlQ || "";
+    filterCards();
+  }
   if (searchInput) {
-    var urlQ = new URLSearchParams(window.location.search).get("q");
-    if (urlQ) {
-      searchInput.value = urlQ;
-      filterCards();
-    }
+    syncSearchFromUrl();
     searchInput.addEventListener("input", filterCards);
+    window.addEventListener("hashchange", syncSearchFromUrl);
   }
   if (searchBtn) {
     searchBtn.addEventListener("click", function () {
       if (searchInput && window.location.pathname === "/") {
         var val = searchInput.value.trim();
         if (val) {
-          window.location.href = "/guides/?q=" + encodeURIComponent(val);
+          window.location.href = "/guides/#q=" + encodeURIComponent(val);
           return;
         }
       }
@@ -167,9 +170,9 @@
       var redOther = (dining + mobile + fx) * 0.01 - fx * 0.0195;
       var redNet = redOnline + redOther;
 
-      // CITIC Motion: 6% on online + dining (extra 5.45% capped at $200/mo), 0.55% base (minus 1.95% FX on overseas)
-      var motionBase = total * 0.0055;
-      var motionExtra = Math.min(200, (online + dining) * 0.0545);
+      // CITIC Motion: monthly retail spend >= $3,800 unlocks 5.6% extra on online + dining, capped at $200; 0.4% base
+      var motionExtra = total >= 3800 ? Math.min(200, (online + dining) * 0.056) : 0;
+      var motionBase = total * 0.004;
       var motionNet = motionBase + motionExtra - fx * 0.0195;
 
       // BOC Chill: 0.4% base + up to $150 extra on online/mobile/overseas (~4.6% extra)
