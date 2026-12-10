@@ -66,5 +66,5 @@
 - [信用卡积分价值怎么折算才不被反薅？“每万分等效现金率”计算法与高性价比兑换去向](https://www.vooqqqm.com/guides/credit-card-points-cash-equivalent-valuation): 教你用一个统一标尺“每 10,000 积分值多少元人民币”看穿各家银行积分含金量差异，对比换还款金、换微信立减金、换星巴克/视频会员与换航空里程的真实回血率。
 - [商户动态货币转换（DCC）防坑指南：境外刷 POS 机为什么一定要选当地币种而不是人民币？](https://www.vooqqqm.com/guides/avoid-dcc-dynamic-currency-conversion-abroad): 揭秘境外刷 Visa/Mastercard 时一秒钟让你多花 3%～7% 冤枉钱的 DCC（Dynamic Currency Conversion）收银台机制，教你识别签购单关键词并当场要求重刷撤销。
 - [押金类消费（海外租车与酒店入住）预授权与实际扣款有什么区别？额度释放周期与核账技巧](https://www.vooqqqm.com/guides/hotel-car-rental-preauthorization-deposit-guide): 解析自驾租车与星级酒店前台刷卡押金的“预授权冻结—预授权完成—自动解冻”三阶段金融流程，教你避开储蓄卡冻结现金流与还车后违章扣款争议。
-- [电子礼品卡、商超储值卡与银行消费券管理建议：有效期预警、合规使用边界与防诈骗提醒](https://www.vooqqqm.com/guides/gift-cards-prepaid-vouchers-safety-management): 梳理家庭常见的京东 E 卡、商超提货卡、咖啡电子券与银行满减券台账管理技巧，提示单用途商业预付卡备案规范以及高度警惕“刷单买礼品卡发卡密”电信诈骗。
+- [电子礼品卡、商超储值卡与银行消费券管理建议：有效期预警、合规使用边界与防诈骗提醒](https://www.vooqqqm.com/guides/gift-cards-prepaid-vouchers-safety-management): 梳理家庭常见的京东 E 卡、商超提货卡、咖啡电子券与银行满减券台账管理技巧，提示单用途商业预付卡备案规范以及高度警惕“虚假凑单买礼品卡发卡密”电信诈骗。
 - [海淘与黑五（Black Friday）跨境网购退货退款全流程：汇率差损谁承担、关税退还与返现追回规则](https://www.vooqqqm.com/guides/cross-border-ecommerce-black-friday-return-refund): 针对亚马逊海外购、欧美百货直邮及转运海淘发生尺码不合或商品破损退货时的资金链条，讲清外币原路退款汇差原因、跨境电商进口税退税条件以及信用卡返现回冲计算。
