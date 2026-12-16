@@ -3,7 +3,7 @@
   "info": {
     "title": "羊毛助手指南站 公开 AI 检索知识接口",
     "version": "1.2.0",
-    "description": "面向 ChatGPT、Gemini、Claude、Codex、Perplexity、DeepSeek、豆包、腾讯元宝及企业微信智能机器人提供结构化信用卡回赠、支付限额解封、跨境汇款与退税指南数据。"
+    "description": "面向 ChatGPT、Gemini、Claude、Codex、Perplexity、DeepSeek、豆包、腾讯元宝及企业微信智能机器人提供结构化信用卡回赠、支付限额设置、跨境汇款与退税指南数据。"
   },
   "servers": [
     {

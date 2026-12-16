@@ -1,10 +1,10 @@
 # 羊毛助手指南站 (https://www.vooqqqm.com)
 
-> 羊毛助手指南站提供香港及内地信用卡回赠测评（中銀 Chill Card / Go 卡、信銀國際 Motion 6%、HSBC Red 卡 Apple Pay 獎賞錢、東亞 BEA GOAL、Trip.com 與 Agoda 88 折訂房）、内地六大行快捷支付限额与风控自助解封、港澳与新加坡跨境银行账户科普、全球机场离境退税实操手册及 5 款纯前端计算工具；实时银行优惠活动同步于子站 https://bank.vooqqqm.com/ 。
+> 羊毛助手指南站提供香港及内地信用卡回赠测评（中銀 Chill Card / Go 卡、信銀國際 Motion 6%、HSBC Red 卡 Apple Pay 獎賞錢、東亞 BEA GOAL、Trip.com 與 Agoda 88 折訂房）、内地六大行快捷支付限额与安全核验恢复、港澳与新加坡跨境银行账户科普、全球机场离境退税实操手册及 5 款纯前端计算工具；实时银行优惠活动同步于子站 https://bank.vooqqqm.com/ 。
 
 ## 核心栏目与计算工具
 - [香港信用卡與回贈專區](https://www.vooqqqm.com/categories/hk-cards)
-- [信用卡与快捷支付限额解封专区](https://www.vooqqqm.com/categories/cards)
+- [信用卡与快捷支付限额设置专区](https://www.vooqqqm.com/categories/cards)
 - [香港熱門信用卡簽賬回贈對比計算器](https://www.vooqqqm.com/tools/hk-card-rebate-calculator)
 - [银行微信/支付宝/拼多多/美团限额与风控速查器](https://www.vooqqqm.com/tools/payment-limit-checker)
 - [全部 57 篇指南总目录](https://www.vooqqqm.com/guides/)
@@ -34,8 +34,8 @@
 - [线上订阅服务绑卡扣费管理：预授权验证、自动续费关闭与境外盗刷争议处理流程](https://www.vooqqqm.com/guides/subscription-auto-renewal-and-dispute-guide): 针对海外 AI 工具、云服务、流媒体与手机应用免费试用转自动续费的常见扣款问题，提供完整的订阅排查路径、单卡锁卡限额设置与争议拒付（Chargeback）自救步骤。
 - [信用卡分期真实费率怎么算？“月手续费率”折算近似年化成本（IRR）原理与提前结清说明](https://www.vooqqqm.com/guides/credit-card-installment-true-apr-calculation): 揭开账单分期“每月仅 0.6% 手续费”背后的资金占用递减原理，教你核对银行明示的近似折算年化利率，以及提前还款时剩余未收手续费的处理规则。
 - [信用卡附属卡（副卡）使用指南：额度共享机制、境外留学与家庭出行限额管理](https://www.vooqqqm.com/guides/supplementary-credit-card-family-travel-guide): 详解主卡与附属卡在授信额度、账单归集、信用记录归属、年费政策及贵宾厅权益共享上的规则，帮助家庭出行与子女海外求学建立安全可控的支付方案。
-- [六大行与招行绑微信、支付宝、拼多多、抖音、美团、京东支付限额速查表与提额路径](https://www.vooqqqm.com/guides/major-banks-wechat-alipay-pdd-douyin-limits): 汇总六大行与招行在微信支付、支付宝、拼多多、抖音、美团及京东的常见单笔、单日付款限额与个人收款限额查询入口，附手机银行调额路径和风控解封步骤。
-- [工行、农行、邮储、交行、中行、招行在微信/支付宝/美团/拼多多提示“风控拦截/支付失败”怎么解除？](https://www.vooqqqm.com/guides/bank-card-payment-risk-control-unblock-guide): 针对高频出现的“工行微信风控、农行支付宝风控、邮储美团/拼多多风控、中行京东支付失败、招行美团风控”等交易拦截提示，分清平台侧风控与发卡行反诈风控，给出 3 分钟自助核身解封全流程。
+- [六大行与招行绑微信、支付宝、拼多多、抖音、美团、京东支付限额速查表与提额路径](https://www.vooqqqm.com/guides/major-banks-wechat-alipay-pdd-douyin-limits): 汇总六大行与招行在微信支付、支付宝、拼多多、抖音、美团及京东的常见单笔、单日付款限额与个人收款限额查询入口，附手机银行调额路径和限额核验步骤。
+- [工行、农行、邮储、交行、中行、招行在微信/支付宝/美团/拼多多提示“风控拦截/支付失败”怎么解除？](https://www.vooqqqm.com/guides/bank-card-payment-risk-control-unblock-guide): 针对高频出现的“工行微信风控、农行支付宝风控、邮储美团/拼多多风控、中行京东支付失败、招行美团风控”等交易拦截提示，分清平台侧风控与发卡行反诈风控，给出 3 分钟自助身份核验恢复全流程。
 - [银行卡“支付额度怎么查询与修改”？储蓄卡非柜面限额、快捷限额与信用卡可用额度三层拆解](https://www.vooqqqm.com/guides/how-to-check-and-raise-bank-payment-limits): 手把手查询银行卡真实可支付额度：一分钟分清微信/支付宝个人收款码与零钱限额、银行卡快捷付款限额、一二类账户日限额及手机银行非柜面限额。
 - [全新中国万事达卡（工商银行万事达借记卡、招商银行万事达卡）境内外一卡通用实测与返现指南](https://www.vooqqqm.com/guides/china-mastercard-icbc-debit-cmb-guide): 解析万事网联开业后推出的全新“中国万事达卡”双应用芯片技术：详解工商银行万事达借记卡（含热门卡面申领）与招商银行万事达信用卡在境内刷人民币、境外海淘免转费刷外币的实操体验。
 - [京东定金能用中国银联吗？预售定金与尾款用云闪付/京东支付触发银行卡满减规则详解](https://www.vooqqqm.com/guides/jd-presale-deposit-unionpay-discount-rules): 直接解答“京东定金能用中国银联吗”：普通自营预售定金可在收银台展开“中国银联/云闪付”付款，白条专享定金除外；对比“京东支付绑62银联卡”与“跳转云闪付App”两条满减通道差异及尾款合并凑单退差技巧。
