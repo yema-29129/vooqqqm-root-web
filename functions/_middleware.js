@@ -1,3 +1,5 @@
+import { CPS_ROUTES } from "./cps-routes.js";
+
 const GONE_PREFIXES = [
   "/sample-page",
   "/talk",
@@ -24,6 +26,8 @@ const GONE_PREFIXES = [
 ];
 
 const LEGACY_REDIRECTS = new Map([
+  ["/coupons.html", "/coupons"],
+  ["/coupons/", "/coupons"],
   ["/出国旅游", "/categories/travel"],
   ["/银行开户", "/categories/cross-border"],
   ["/银行开户/跨境汇款", "/categories/cross-border"],
@@ -80,6 +84,39 @@ export async function onRequest(context) {
     return Response.redirect(url.toString(), 301);
   }
 
+  // Canonicalize /coupons.html or /coupons/ to extensionless /coupons
+  if (rawLower === "/coupons.html" || rawLower === "/coupons/") {
+    return Response.redirect("https://www.vooqqqm.com/coupons", 301);
+  }
+
+  // First-party Google-safe CPS redirector (/go/<offer_id> -> 302 + X-Robots-Tag: noindex, nofollow)
+  const goMatch = rawLower.match(/^\/go\/([a-z0-9-]+)\/?$/);
+  if (goMatch) {
+    const target = CPS_ROUTES[goMatch[1]];
+    if (target) {
+      const method = context.request.method.toUpperCase();
+      if (method !== "GET" && method !== "HEAD") {
+        return new Response("Method Not Allowed", {
+          status: 405,
+          headers: {
+            "allow": "GET, HEAD",
+            "x-robots-tag": "noindex, nofollow, noarchive",
+            "cache-control": "no-store",
+          },
+        });
+      }
+      return new Response(null, {
+        status: 302,
+        headers: {
+          "location": target,
+          "x-robots-tag": "noindex, nofollow, noarchive",
+          "cache-control": "no-store, no-cache, must-revalidate",
+          "referrer-policy": "no-referrer-when-downgrade",
+        },
+      });
+    }
+  }
+
   // Legacy WordPress paths -> 301 permanent redirect to clean canonical guide/category
   const mapped = LEGACY_REDIRECTS.get(decodedTrimmed);
   if (mapped) {
@@ -92,7 +129,7 @@ export async function onRequest(context) {
     return Response.redirect("https://www.vooqqqm.com/categories/cross-border", 301);
   }
 
-  // Obsolete WordPress system/stock paths -> 410 Gone
+  // Obsolete WordPress system/stock paths (and unknown legacy /go/* slugs) -> 410 Gone
   if (/^\/wp-[a-z0-9_-]*\.php$/i.test(rawLower)) {
     return new Response("410 Gone", {
       status: 410,

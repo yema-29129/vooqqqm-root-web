@@ -25,7 +25,7 @@
   <meta property="og:site_name" content="羊毛助手指南站">
   <meta property="og:image" content="https://www.vooqqqm.com/assets/logo-lijianjin.png">
   <link rel="icon" type="image/png" href="/assets/logo-lijianjin.png">
-  <link rel="stylesheet" href="/assets/root-style.css?v=20261206-seo4">
+  <link rel="stylesheet" href="/assets/root-style.css?v=20261226-cps1">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "定投複利計算器與周期攢錢終值計算器", "description": "定投复利计算器与定期定額複利計算機：输入初始本金、每期定额、年化利率和年限，模拟长期复利、周期消费储蓄与标普500定投数学终值；仅作复利计息数学演示。", "url": "https://www.vooqqqm.com/tools/compound-calculator", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "zh-CN", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CNY"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.vooqqqm.com/"}, {"@type": "ListItem", "position": 2, "name": "在线计算工具", "item": "https://www.vooqqqm.com/tools/"}, {"@type": "ListItem", "position": 3, "name": "定投複利計算器與周期攢錢終值計算器", "item": "https://www.vooqqqm.com/tools/compound-calculator"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "每月定投应该选择期初存入还是期末存入？", "acceptedAnswer": {"@type": "Answer", "text": "发薪日或每月月初立即投入选择期初存入；月底结余再投入选择期末存入。期初投入会比期末投入多享受一期复利。"}}, {"@type": "Question", "name": "年化利率为 0 时计算器还能使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。年化利率为 0 时，终值就是初始本金加全部定额投入，不产生利息，工具会直接按累计本金计算。"}}, {"@type": "Question", "name": "复利计算结果是不是银行或理财产品承诺收益？", "acceptedAnswer": {"@type": "Answer", "text": "不是。本工具只演示数学终值，不代表任何存款、基金或理财产品的实际回报，也不构成投资建议。"}}, {"@type": "Question", "name": "标普500定投计算器数学模拟可以预测真实收益吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能。本页只能把用户自行输入的假设年化利率代入定投复利公式，未计市场波动、汇率、税费、申购赎回成本与亏损路径，不提供任何指数或投资产品的收益预测。"}}]}]}</script>
   <script defer src="https://yunmai.vooqqqm.com/s.js"></script>
 </head>
@@ -53,6 +53,7 @@
         <a class="nav-link" href="/categories/travel">旅行退税</a>
         <a class="nav-link active" href="/tools/">计算工具</a>
         <a class="nav-link" href="/guides/">全部指南</a>
+        <a class="nav-link nav-coupon" href="/coupons">领券中心</a>
         <a class="nav-cta" href="https://bank.vooqqqm.com/">实时活动库 ↗</a>
       </nav>
     </div>
@@ -112,13 +113,41 @@
         <h2>计算公式与使用说明</h2>
         <p>本工具采用标准金融数学中的“复利现值终值 ＋ 年金终值公式”组合计算：设每期利率 <code>i = 年化利率 / 每年期数</code>，总期数 <code>N = 年限 × 每年期数</code>。当选择“期末存入（普通年金）”时，期末终值等于 <code>初始本金 × (1 + i)^N + 每期存入 × [((1 + i)^N - 1) / i]</code>；当选择“期初存入（即付年金）”时，每期定额部分多享受一期计息，因此乘以 <code>(1 + i)</code>。</p>
         <p>延伸阅读：<a href="/guides/monthly-savings-plan-future-value-math">《零存整取与按月攒钱计划怎么测算终值？期初存入与期末存入公式差异》</a>。</p>
+                <aside class="root-cps-box" id="sec-coupons" data-nosnippet aria-label="配套优惠券与预订入口">
+          <div class="root-cps-head">
+            <div class="root-cps-title-wrap">
+              <span class="root-cps-badge">叠加领券</span>
+              <h3>算完回赠顺手领：配套平台红包与官方预订优惠</h3>
+            </div>
+            <a class="root-cps-all" href="/coupons">查看全部 64 项领券入口 →</a>
+          </div>
+          <div class="root-cps-grid">
+          <a class="root-cps-item" href="/go/meituan-delivery" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">美团外卖红包</span><span class="root-cps-disc">红包金额按账号和商家展示</span></span><span class="root-cps-tip">红包是否可叠加信用卡或支付立减，以结算页为准。</span></span><span class="root-cps-go">领券 ↗</span></a>
+          <a class="root-cps-item" href="/go/jd-mall-subsidy" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">京东精选好物补贴券</span><span class="root-cps-disc">官方频道专属满减补贴券与限时秒杀价</span></span><span class="root-cps-tip">京东收银台选择京东支付绑定的活动银行卡可叠加银行立减。</span></span><span class="root-cps-go">补贴好物 ↗</span></a>
+          <a class="root-cps-item" href="/go/didi-ride" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">滴滴打车红包</span><span class="root-cps-disc">以账户领取页面为准</span></span><span class="root-cps-tip">检查银行优惠是否限定微信或 App 内支付。</span></span><span class="root-cps-go">领券 ↗</span></a>
+          <a class="root-cps-item" href="/go/fliggy-hotel" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">飞猪酒店红包</span><span class="root-cps-disc">目录标注 267 元券包，由多项权益组成</span></span><span class="root-cps-tip">酒店促销和银行支付活动能否同用，以订单页为准。</span></span><span class="root-cps-go">优惠 ↗</span></a>
+          <a class="root-cps-item" href="/go/pdd-coupon-center" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">拼多多百亿补贴领券中心</span><span class="root-cps-disc">官方百亿补贴会场及专享满减抵扣券</span></span><span class="root-cps-tip">结算页使用多多支付或微信支付可叠加对应银行首绑/满减优惠。</span></span><span class="root-cps-go">补贴领券 ↗</span></a>
+          <a class="root-cps-item" href="/go/meituan-tuangou" target="_blank" rel="sponsored nofollow noopener"><span class="root-cps-meta"><span class="root-cps-name-row"><span class="root-cps-name">美团到店餐饮团购券</span><span class="root-cps-disc">餐饮茶饮团购低至 5 折起，以门店页面展示为准</span></span><span class="root-cps-tip">购买团购券付款时选择对应活动银行卡或微信/支付宝可享双重立减。</span></span><span class="root-cps-go">团购优惠 ↗</span></a>
+          </div>
+          <p class="root-cps-note">提示：先领取上方平台优惠券或红包，结账收银台再选高回赠信用卡、微信立减金或云闪付支付（含推广合作链接，不增加任何额外支付成本，具体抵扣以商户结算页为准）。</p>
+        </aside>
         <section class="faq-box" id="sec-faq"><h2>常见问题解答（FAQ）</h2><div class="faq-item"><strong>Q：每月定投应该选择期初存入还是期末存入？</strong><p>A：发薪日或每月月初立即投入选择期初存入；月底结余再投入选择期末存入。期初投入会比期末投入多享受一期复利。</p></div><div class="faq-item"><strong>Q：年化利率为 0 时计算器还能使用吗？</strong><p>A：可以。年化利率为 0 时，终值就是初始本金加全部定额投入，不产生利息，工具会直接按累计本金计算。</p></div><div class="faq-item"><strong>Q：复利计算结果是不是银行或理财产品承诺收益？</strong><p>A：不是。本工具只演示数学终值，不代表任何存款、基金或理财产品的实际回报，也不构成投资建议。</p></div><div class="faq-item"><strong>Q：标普500定投计算器数学模拟可以预测真实收益吗？</strong><p>A：不能。本页只能把用户自行输入的假设年化利率代入定投复利公式，未计市场波动、汇率、税费、申购赎回成本与亏损路径，不提供任何指数或投资产品的收益预测。</p></div></section>
         <div class="notice-disclaimer">免责声明：本计算器为纯数学公式演示工具，测算结果不代表任何银行存款承诺或理财产品实际收益。</div>
       </article>
       <aside>
+        <div class="sidebar-card root-side-cps" data-nosnippet>
+          <h3>本页配套领券捷径</h3>
+          <div class="root-side-cps-list">
+            <a class="root-side-cps-link" href="/go/meituan-delivery" target="_blank" rel="sponsored nofollow noopener"><span>美团外卖红包</span><span>领券 ↗</span></a>
+            <a class="root-side-cps-link" href="/go/jd-mall-subsidy" target="_blank" rel="sponsored nofollow noopener"><span>京东精选好物补贴券</span><span>补贴好物 ↗</span></a>
+            <a class="root-side-cps-link" href="/go/didi-ride" target="_blank" rel="sponsored nofollow noopener"><span>滴滴打车红包</span><span>领券 ↗</span></a>
+          </div>
+          <a class="panel-btn" href="/coupons">全部 64 项领券比价中心 →</a>
+        </div>
         <div class="sidebar-card">
           <h3>其他实用计算器</h3>
           <ul class="side-links">
+            <li><a href="/coupons">64 项出行外卖领券中心</a></li>
             <li><a href="/tools/hk-card-rebate-calculator">香港信用卡回贈計算器</a></li>
             <li><a href="/tools/payment-limit-checker">銀行支付限額與風控速查器</a></li>
             <li><a href="/tools/simple-interest-calculator">定期存款單利利息計算器</a></li>
@@ -154,7 +183,7 @@
           <ul>
             <li><a href="/about">关于我们</a></li>
             <li><a href="/editorial-policy">编辑与核验规范</a></li>
-            <li><a href="/privacy">隐私政策（含广告 Cookie 说明）</a></li>
+            <li><a href="/privacy">隐私政策与推广披露</a></li>
             <li><a href="/disclaimer">免责声明</a></li>
             <li><a href="/terms">使用条款</a></li>
             <li><a href="/contact">联系方式</a></li>
@@ -164,6 +193,7 @@
         <div>
           <h4>热门工具与站内入口</h4>
           <ul>
+            <li><a href="/coupons">64 项出行外卖领券中心</a></li>
             <li><a href="/tools/hk-card-rebate-calculator">香港信用卡回贈計算器</a></li>
             <li><a href="/tools/payment-limit-checker">銀行支付限額速查器</a></li>
             <li><a href="/tools/compound-calculator">定投複利計算器</a></li>
@@ -179,16 +209,15 @@
       </div>
     </div>
   </footer>
-
   <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie 与隐私提示">
     <div style="flex:1;min-width:260px;">
-      本站使用必要本地存储以记住您的浏览偏好，并接入 Google AdSense 广告服务（Google 及其合作伙伴可能使用 Cookie 提供相关广告与频次控制）。详见 <a href="/privacy" style="color:#5eead4;text-decoration:underline;">《隐私政策》</a>。
+      本站使用必要本地存储以记住您的浏览偏好；站内部分商户领券入口含官方联盟推广合作（采用隔离跳转，不增加您任何额外支付成本）。详见 <a href="/privacy" style="color:#5eead4;text-decoration:underline;">《隐私政策》</a> 与 <a href="/disclaimer" style="color:#5eead4;text-decoration:underline;">《免责声明》</a>。
     </div>
     <div class="cookie-actions">
       <button type="button" class="cookie-necessary" id="cookieNecessaryBtn">仅必要功能</button>
-      <button type="button" class="cookie-accept" id="cookieAcceptBtn">同意并继续</button>
+      <button type="button" class="cookie-accept" id="cookieAcceptBtn">知悉并继续</button>
     </div>
   </div>
-  <script defer src="/assets/root-app.js?v=20261206-seo4"></script>
+  <script defer src="/assets/root-app.js?v=20261226-cps1"></script>
 </body>
 </html>

@@ -270,4 +270,46 @@
     limBtn.addEventListener("click", runLim);
     runLim();
   }
+
+  // 6. /coupons Instant Category & Bilingual Search Filter
+  var couponTabs = document.querySelectorAll("[data-coupon-tab]");
+  var couponInput = document.getElementById("couponSearchInput");
+  if (couponTabs.length || couponInput) {
+    var activeCat = "all";
+    var filterCoupons = function () {
+      var q = couponInput ? normText(couponInput.value.trim()) : "";
+      var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+      var shown = 0;
+      document.querySelectorAll("[data-coupon-card]").forEach(function (card) {
+        var cat = card.getAttribute("data-cat") || "";
+        var hay = normText(card.getAttribute("data-search") || "");
+        var catOk = activeCat === "all" || cat === activeCat;
+        var qOk = tokens.every(function (tk) { return hay.indexOf(tk) !== -1; });
+        var ok = catOk && qOk;
+        card.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      });
+      document.querySelectorAll("[data-coupon-section]").forEach(function (sec) {
+        var visibleInSec = sec.querySelectorAll('[data-coupon-card]:not([style*="display: none"])').length;
+        sec.style.display = visibleInSec ? "" : "none";
+      });
+      var hint = document.getElementById("couponFilterHint");
+      if (hint) {
+        hint.textContent = (activeCat !== "all" || tokens.length)
+          ? ("當前顯示 " + shown + " 項可用優惠與預訂入口")
+          : "";
+      }
+    };
+    couponTabs.forEach(function (tab) {
+      tab.addEventListener("click", function () {
+        couponTabs.forEach(function (t) { t.classList.remove("active"); });
+        tab.classList.add("active");
+        activeCat = tab.getAttribute("data-coupon-tab") || "all";
+        filterCoupons();
+      });
+    });
+    if (couponInput) {
+      couponInput.addEventListener("input", filterCoupons);
+    }
+  }
 })();
