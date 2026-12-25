@@ -13,7 +13,7 @@ TEMP_DIR = ROOT.parent
 BANK_OFFERS_JSON = TEMP_DIR / "bank-campaigns-web/config/cps-offers.json"
 ROOT_JTK_JSON = TEMP_DIR / ".root-jtk-links.json"
 
-ASSET_VER = "20261226-cps1"
+ASSET_VER = "20261226-cps2"
 CHANNEL = "yangmaozhushou"
 REL = 'rel="sponsored nofollow noopener"'
 
@@ -38,6 +38,13 @@ TP_MAIN_LINKS = {
     "kiwi-intl-flights": "https://kiwi.tpk.mx/f6nfwZmY",
     "saily-global-esim": "https://saily.tpk.mx/wCWm77Yn",
     "gocity-sightseeing-pass": "https://gocity.tpk.mx/cF2d4pCF",
+    "klook-eu-rail-pass": "https://klook.tpk.mx/Z2fj6Tcf",
+    "klook-tw-highspeed-rail": "https://klook.tpk.mx/Ypuih1m3",
+    "autoeurope-car-rental": "https://autoeurope.tpk.mx/Z8p6KGKd",
+    "aviasales-intl-flights": "https://aviasales.tpk.mx/PHlQvgwN",
+    "gettransfer-charter": "https://gettransfer.tpk.mx/q8fcCbxj",
+    "radical-storage-luggage": "https://radicalstorage.tpk.mx/5nEnJrU1",
+    "wegottrip-audio-tours": "https://wegotrip.tpk.mx/5j9V186k",
 }
 
 CATEGORIES_ORDER = [
@@ -50,37 +57,49 @@ CATEGORIES_ORDER = [
 ]
 
 SCENE_RULES = [
+    (re.compile(r"hk-mainland-outbound-pc-flight-rail-car", re.I), [
+        "ctrip-international-flight", "klook-eu-rail-pass", "autoeurope-car-rental",
+        "ctrip-japan-hotel", "ctrip-cruise", "aviasales-intl-flights",
+    ]),
+    (re.compile(r"pc-jd-3c-appliances-subsidy", re.I), [
+        "jd-mall-subsidy", "jd-miaosha", "pdd-coupon-center",
+        "fliggy-88vip-hotel", "parcel-shipping", "member-cards",
+    ]),
     (re.compile(r"macau|澳门|澳門", re.I), [
         "ctrip-macau-hotel", "klook-macau-tickets", "tongcheng-outbound-hotel",
         "klook-outbound-deals", "airalo-global-esim", "ctrip-forex-exchange",
     ]),
     (re.compile(r"japan|日本|suica|icoca|西瓜卡", re.I), [
-        "klook-japan-jr-pass", "ctrip-global-hotel", "airalo-global-esim",
-        "yesim-global-esim", "klook-outbound-deals", "kiwi-intl-flights",
+        "ctrip-japan-hotel", "klook-japan-jr-pass", "ctrip-international-flight",
+        "airalo-global-esim", "radical-storage-luggage", "yesim-global-esim",
     ]),
     (re.compile(r"europe|schengen|欧洲|申根|global-blue", re.I), [
-        "tiqets-museum-passes", "gocity-sightseeing-pass", "airalo-global-esim",
-        "ctrip-global-hotel", "airhelp-flight-claim", "qeeq-global-car",
+        "klook-eu-rail-pass", "autoeurope-car-rental", "tiqets-museum-passes",
+        "wegottrip-audio-tours", "airalo-global-esim", "airhelp-flight-claim",
     ]),
-    (re.compile(r"korea|singapore|malaysia|韩国|新加坡|马来西亚|首尔|济州|樟宜", re.I), [
-        "klook-outbound-deals", "kkday-outbound-tours", "ctrip-global-hotel",
-        "airalo-global-esim", "saily-global-esim", "kiwi-intl-flights",
+    (re.compile(r"korea|韩国|首尔|济州", re.I), [
+        "ctrip-korea-hotel", "ctrip-international-flight", "klook-outbound-deals",
+        "airalo-global-esim", "ctrip-cruise", "saily-global-esim",
+    ]),
+    (re.compile(r"singapore|malaysia|新加坡|马来西亚|樟宜", re.I), [
+        "ctrip-singapore-hotel", "tongcheng-global-hotel-early", "gocity-sightseeing-pass",
+        "klook-outbound-deals", "airalo-global-esim", "ctrip-international-flight",
     ]),
     (re.compile(r"hk-airport|guangzhou-shenzhen-to-hk|香港国际机场|香港機場|离境税|離境稅", re.I), [
-        "klook-hk-airport-express", "kiwitaxi-airport-transfer", "kiwi-intl-flights",
+        "klook-hk-airport-express", "ctrip-international-flight", "ctrip-airport-transfer",
         "ctrip-hk-hotel", "airalo-hong-kong-esim", "klook-hk-octopus",
     ]),
     (re.compile(r"flight-delay|airport-lounge|航班延误|贵宾厅|龙腾", re.I), [
-        "airhelp-flight-claim", "kiwi-intl-flights", "meituan-flight",
-        "didi-flight", "kiwitaxi-airport-transfer", "ctrip-global-hotel",
+        "ctrip-international-flight", "aviasales-intl-flights", "airhelp-flight-claim",
+        "ctrip-airport-transfer", "meituan-flight", "fliggy-miles-hotel",
     ]),
     (re.compile(r"car-rental|租车|预授权|押金", re.I), [
-        "qeeq-global-car", "economybookings-car", "localrent-car-rental",
-        "ctrip-car-rental", "fliggy-car-rental", "ctrip-global-hotel",
+        "autoeurope-car-rental", "qeeq-global-car", "economybookings-car",
+        "localrent-car-rental", "ctrip-car-rental", "fliggy-hotel-pass",
     ]),
-    (re.compile(r"trip-com|agoda|订房|訂房", re.I), [
-        "ctrip-hk-hotel", "ctrip-global-hotel", "tongcheng-outbound-hotel",
-        "fliggy-luxury-hotel", "klook-outbound-deals", "airalo-global-esim",
+    (re.compile(r"trip-com|agoda|订房|訂房|annual-fee-waiver", re.I), [
+        "ctrip-hk-hotel", "ctrip-japan-hotel", "fliggy-88vip-hotel",
+        "fliggy-hotel-pass", "tongcheng-global-hotel-early", "ctrip-international-flight",
     ]),
     (re.compile(r"boc-go-card|北上|12306", re.I), [
         "ctrip-train", "meituan-delivery", "didi-ride",
@@ -175,14 +194,14 @@ def load_offers():
         offers.append(item)
         routes[oid] = url
 
-    if len(offers) != 64 or len(routes) != 64:
-        raise AssertionError(f"Expected 64 offers, got {len(offers)}")
+    if len(offers) != 81 or len(routes) != 81:
+        raise AssertionError(f"Expected 81 offers, got {len(offers)}")
     return offers, routes
 
 
 def write_cps_routes_js(routes):
     lines = [
-        '// Auto-generated by scripts/build_root_cps.py — Channel: yangmaozhushou (64 verified offers)',
+        '// Auto-generated by scripts/build_root_cps.py — Channel: yangmaozhushou (81 verified offers)',
         f'export const CHANNEL = "{CHANNEL}";',
         'export const CPS_ROUTES = {',
     ]
@@ -243,7 +262,7 @@ def render_inline_cps_box(matched, heading="配套优惠券与官方预订入口
         '              <span class="root-cps-badge">叠加领券</span>\n'
         f'              <h3>{escape(heading)}</h3>\n'
         '            </div>\n'
-        '            <a class="root-cps-all" href="/coupons">查看全部 64 项领券入口 →</a>\n'
+        '            <a class="root-cps-all" href="/coupons">查看全部 81 项领券入口 →</a>\n'
         '          </div>\n'
         f'          <div class="{grid_cls}">\n'
         + "\n".join(cards) + "\n"
@@ -266,7 +285,7 @@ def render_sidebar_cps(matched):
         '          <div class="root-side-cps-list">\n'
         f'{links}\n'
         '          </div>\n'
-        '          <a class="panel-btn" href="/coupons">全部 64 项领券比价中心 →</a>\n'
+        '          <a class="panel-btn" href="/coupons">全部 81 项领券比价中心 →</a>\n'
         '        </div>'
     )
 
@@ -280,7 +299,7 @@ def render_hub_section(matched, title, subtitle):
         f'          <h2>{escape(title)}</h2>\n'
         f'          <p>{escape(subtitle)}</p>\n'
         '        </div>\n'
-        '        <a href="/coupons">进入 64 项领券中心 →</a>\n'
+        '        <a href="/coupons">进入 81 项领券中心 →</a>\n'
         '      </div>\n'
         f'{box}\n'
         '    </section>'
@@ -294,7 +313,7 @@ def patch_common_chrome(html, active_coupons=False):
 
     # 2. Clean prior injected CPS blocks so reruns are 100% idempotent
     html = re.sub(r'\s*<a class="nav-link nav-coupon(?:\s+active)?" href="/coupons">[^<]*</a>', '', html)
-    html = re.sub(r'\s*<li><a href="/coupons">64 项出行外卖领券中心</a></li>', '', html)
+    html = re.sub(r'\s*<li><a href="/coupons">(?:64|81) 项出行外卖领券中心</a></li>', '', html)
     html = re.sub(r'\s*<aside class="root-cps-box"[^>]*>.*?</aside>', '', html, flags=re.S)
     html = re.sub(r'\s*<div class="sidebar-card root-side-cps"[^>]*>.*?</div>\s*</div>', '', html, flags=re.S)
     # Careful cleanup for root-side-cps
@@ -320,7 +339,7 @@ def patch_common_chrome(html, active_coupons=False):
     )
     html = html.replace(
         '<li><a href="/tools/hk-card-rebate-calculator">',
-        '<li><a href="/coupons">64 项出行外卖领券中心</a></li>\n            <li><a href="/tools/hk-card-rebate-calculator">',
+        '<li><a href="/coupons">81 项出行外卖领券中心</a></li>\n            <li><a href="/tools/hk-card-rebate-calculator">',
     )
 
     # 5. Update Cookie bar text (remove obsolete AdSense reference)
@@ -434,9 +453,9 @@ def build_coupons_page(offers):
         "@graph": [
             {
                 "@type": "CollectionPage",
-                "name": "出境游、酒店机票与外卖打车领券比价中心（64项官方合作入口）｜羊毛助手指南站",
+                "name": "出境游、酒店机票与外卖打车领券比价中心（81项官方合作入口）｜羊毛助手指南站",
                 "url": "https://www.vooqqqm.com/coupons",
-                "description": "汇总 64 项经人工核验的港澳及出境游 eSIM、机场快线、八达通、携程飞猪酒店、国际租车及美团京东外卖打车领券入口，附香港高回赠信用卡与内地银行立减金双重叠加指南。",
+                "description": "汇总 81 项经人工核验的港澳及出境游国际机票、日欧铁路通票、英国欧洲租车、邮轮选舱、eSIM、八达通及内地外卖打车电脑数码补贴入口，附高回赠信用卡双重叠加指南。",
                 "inLanguage": "zh-CN",
                 "isPartOf": {"@type": "WebSite", "name": "羊毛助手指南站", "url": "https://www.vooqqqm.com/"},
             },
@@ -484,8 +503,8 @@ def build_coupons_page(offers):
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>出境游、酒店机票与外卖打车领券比价中心（64项官方合作入口）｜羊毛助手指南站</title>
-  <meta name="description" content="汇总 64 项经人工核验的港澳及出境游 eSIM、机场快线、八达通、携程飞猪酒店、国际租车及美团京东外卖打车领券入口，附香港高回赠信用卡与内地银行立减金双重叠加指南。">
+  <title>出境游、酒店机票与外卖打车领券比价中心（81项官方合作入口）｜羊毛助手指南站</title>
+  <meta name="description" content="汇总 81 项经人工核验的港澳及出境游国际机票、日欧铁路通票、英国欧洲租车、邮轮选舱、eSIM、八达通及内地外卖打车电脑数码补贴入口，附高回赠信用卡双重叠加指南。">
   <meta name="keywords" content="香港旅游优惠券,出境游eSIM优惠,机场快线优惠,八达通优惠,酒店领券叠加信用卡,外卖打车红包,羊毛助手">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="msvalidate.01" content="C09F13C155CD1821058CACBCDCA96FDE">
@@ -500,8 +519,8 @@ def build_coupons_page(offers):
   <link rel="canonical" href="https://www.vooqqqm.com/coupons">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="出境游、酒店机票与外卖打车领券比价中心（64项官方合作入口）｜羊毛助手指南站">
-  <meta property="og:description" content="汇总 64 项经人工核验的港澳及出境游 eSIM、机场快线、八达通、携程飞猪酒店、国际租车及美团京东外卖打车领券入口，附香港高回赠信用卡与内地银行立减金双重叠加指南。">
+  <meta property="og:title" content="出境游、酒店机票与外卖打车领券比价中心（81项官方合作入口）｜羊毛助手指南站">
+  <meta property="og:description" content="汇总 81 项经人工核验的港澳及出境游国际机票、日欧铁路通票、英国欧洲租车、邮轮选舱、eSIM、八达通及内地外卖打车电脑数码补贴入口，附高回赠信用卡双重叠加指南。">
   <meta property="og:url" content="https://www.vooqqqm.com/coupons">
   <meta property="og:site_name" content="羊毛助手指南站">
   <meta property="og:image" content="https://www.vooqqqm.com/assets/logo-lijianjin.png">
@@ -541,13 +560,13 @@ def build_coupons_page(offers):
   </header>
 
   <div class="container">
-    <nav class="breadcrumb" aria-label="面包屑导航"><a href="/">首页</a> / <span>领券比价中心（64 项）</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑导航"><a href="/">首页</a> / <span>领券比价中心（81 项）</span></nav>
 
     <section class="section" style="padding-top:10px;padding-bottom:12px;">
       <div class="article-main" style="padding:26px 28px;">
-        <span class="card-tag hk">官方合作直达 · 双重叠加实操</span>
-        <h1 style="margin:6px 0 12px;">出境游、酒店机票与日常外卖打车领券比价中心</h1>
-        <p style="margin-bottom:14px;">很多读者算清了信用卡的 4%～10% 签账回赠，却漏掉了<strong>下单前先领一层商户平台券</strong>。本站集中整理 <strong>64 项</strong>覆盖港澳与全球自由行（机场快线、八达通、Klook/KKday、全球流量 eSIM、海外租车、港澳星级酒店）及内地高频生活（美团/京东/饿了么外卖、滴滴/T3 打车、飞猪/携程/同程酒店机票、京东/拼多多补贴）的官方合作领券入口。</p>
+        <span class="card-tag hk">官方合作直达 · PC大屏与手机双端核验</span>
+        <h1 style="margin:6px 0 12px;">出境游、国际机酒租车与电脑数码外卖领券比价中心</h1>
+        <p style="margin-bottom:14px;">很多读者算清了信用卡的 4%～10% 签账回赠，却漏掉了<strong>下单前先领一层商户平台券</strong>。本站集中整理 <strong>81 项</strong>覆盖港澳与全球自由行（国际机票比价、日韩新马泰酒店、欧洲铁路 Eurail 通票、台湾高铁 85 折、英国欧洲自驾租车、豪华邮轮、机场快线、八达通、全球 eSIM）及内地高频大单（京东电脑数码国补、88VIP 高星酒店囤房卡、外卖打车补贴）的官方合作入口。</p>
         <div class="table-wrap" style="margin:14px 0 8px;">
           <table class="guide-table">
             <thead>
@@ -607,7 +626,7 @@ def build_coupons_page(offers):
           </div>
         </section>
         <div class="notice-disclaimer">
-          <strong>合作披露与使用提示：</strong>本页收录的 64 项跳转链接均采用 <code>rel="sponsored nofollow"</code> 规范标记，部分商户在您领券成交后可能向本站提供推广佣金支持（不增加您任何支付成本）。具体红包面额、适用城市、房型库存及退改条款均以目标平台结算页实时展示为准。详见 <a href="/disclaimer">《免责声明》</a>。
+          <strong>合作披露与使用提示：</strong>本页收录的 81 项跳转链接均采用 <code>rel="sponsored nofollow"</code> 规范标记，部分商户在您领券成交后可能向本站提供推广佣金支持（不增加您任何支付成本）。具体红包面额、适用城市、房型库存及退改条款均以目标平台结算页实时展示为准。详见 <a href="/disclaimer">《免责声明》</a>。
         </div>
       </article>
     </section>
@@ -647,7 +666,7 @@ def build_coupons_page(offers):
         <div>
           <h4>热门工具与站内入口</h4>
           <ul>
-            <li><a href="/coupons">64 项出行外卖领券中心</a></li>
+            <li><a href="/coupons">81 项出行外卖领券中心</a></li>
             <li><a href="/tools/hk-card-rebate-calculator">香港信用卡回贈計算器</a></li>
             <li><a href="/tools/payment-limit-checker">銀行支付限額速查器</a></li>
             <li><a href="/tools/compound-calculator">定投複利計算器</a></li>
@@ -675,27 +694,78 @@ def build_coupons_page(offers):
 def update_sitemap_and_llms():
     sm_path = PUBLIC / "sitemap.xml"
     sm = sm_path.read_text(encoding="utf-8")
-    if "<loc>https://www.vooqqqm.com/coupons</loc>" not in sm:
-        entry = (
-            "  <url>\n"
-            "    <loc>https://www.vooqqqm.com/coupons</loc>\n"
-            "    <lastmod>2026-12-26</lastmod>\n"
-            "    <changefreq>daily</changefreq>\n"
-            "    <priority>0.9</priority>\n"
-            "  </url>\n"
-        )
-        sm = sm.replace("  <url>\n    <loc>https://www.vooqqqm.com/guides/</loc>", entry + "  <url>\n    <loc>https://www.vooqqqm.com/guides/</loc>", 1)
+    new_urls = [
+        ("https://www.vooqqqm.com/coupons", "0.9"),
+        ("https://www.vooqqqm.com/guides/pc-jd-3c-appliances-subsidy-credit-card-installment-guide", "0.86"),
+        ("https://www.vooqqqm.com/guides/hk-mainland-outbound-pc-flight-rail-car-hotel-comparison-guide", "0.86"),
+    ]
+    for loc, prio in new_urls:
+        if f"<loc>{loc}</loc>" not in sm:
+            entry = (
+                "  <url>\n"
+                f"    <loc>{loc}</loc>\n"
+                "    <lastmod>2026-12-26</lastmod>\n"
+                "    <changefreq>weekly</changefreq>\n"
+                f"    <priority>{prio}</priority>\n"
+                "  </url>\n"
+            )
+            sm = sm.replace("  <url>\n    <loc>https://www.vooqqqm.com/guides/</loc>", entry + "  <url>\n    <loc>https://www.vooqqqm.com/guides/</loc>", 1)
     sm = sm.replace("<loc>https://www.vooqqqm.com/</loc>\n    <lastmod>2026-12-16</lastmod>", "<loc>https://www.vooqqqm.com/</loc>\n    <lastmod>2026-12-26</lastmod>")
     sm_path.write_text(sm, encoding="utf-8")
+
+    # Ensure both new PC guides are surfaced in index.html, guides/index.html, categories/cards.html, categories/travel.html
+    card_3c = '''
+      <article class="article-card" data-guide-card="1" data-search="2026 电脑数码与大家电「国补」叠加京东银联满减、24期免息 PC 端凑单攻略 详解在电脑（PC端）选购笔记本电脑、显示器、NAS 硬盘、手机与大家电时，如何按顺序叠加国家以旧换新补贴（最高20%）、京东超级补贴券、云闪付银行卡满减与24期免息分期。 电脑国补怎么领,京东电脑数码满减,买电脑信用卡24期免息,京东国补叠加银联优惠 信用卡与支付攻略">
+        <div>
+          <span class="card-tag">信用卡与支付攻略</span>
+          <h3><a href="/guides/pc-jd-3c-appliances-subsidy-credit-card-installment-guide">2026 电脑数码与大家电「国补」叠加京东银联满减、24期免息 PC 端凑单攻略</a></h3>
+          <p>详解在电脑（PC端）选购笔记本电脑、显示器、NAS 硬盘、手机与大家电时，如何按顺序叠加国家以旧换新补贴（最高20%）、京东超级补贴券、云闪付银行卡满减与24期免息分期。</p>
+        </div>
+        <div class="card-foot">
+          <span>更新于 2026-12-26</span>
+          <span>阅读约 7 分钟</span>
+        </div>
+      </article>'''
+    card_outbound_pc = '''
+      <article class="article-card" data-guide-card="1" data-search="2026 香港及内地出境游 PC 大屏比价攻略：国际机票、日欧铁路通票、英欧租车与高回赠信用卡搭配 专为习惯在电脑端（PC）规划全家出境自由行的香港与内地旅客整理：涵盖国际联程机票、Klook 欧洲铁路通票 Eurail 与台湾高铁85折、AutoEurope 英国欧洲租车、邮轮选舱及高回赠信用卡结算策略。 欧洲铁路通票Eurail香港,英国租车比价信用卡,日本酒店比价信用卡回赠,台湾高铁85折Klook,国际机票比价攻略,邮轮阳台房选舱攻略 出境旅行与退税 香港信用卡與回贈">
+        <div>
+          <span class="card-tag hk">出境旅行与大屏比价</span>
+          <h3><a href="/guides/hk-mainland-outbound-pc-flight-rail-car-hotel-comparison-guide">2026 香港及内地出境游 PC 大屏比价攻略：国际机票、日欧铁路通票、英欧租车与高回赠信用卡搭配</a></h3>
+          <p>专为习惯在电脑端（PC）规划全家出境自由行的香港与内地旅客整理：涵盖国际联程机票、Klook 欧洲铁路通票 Eurail 与台湾高铁85折、AutoEurope 英国欧洲租车、邮轮选舱及高回赠信用卡结算策略。</p>
+        </div>
+        <div class="card-foot">
+          <span>更新于 2026-12-26</span>
+          <span>阅读约 8 分钟</span>
+        </div>
+      </article>'''
+
+    for hub_rel, cards_to_prepend in [
+        ("index.html", [card_outbound_pc, card_3c]),
+        ("guides/index.html", [card_outbound_pc, card_3c]),
+        ("categories/cards.html", [card_3c]),
+        ("categories/travel.html", [card_outbound_pc]),
+    ]:
+        hp = PUBLIC / hub_rel
+        ht = hp.read_text(encoding="utf-8")
+        for c in reversed(cards_to_prepend):
+            slug_check = re.search(r'href="(/guides/[^"]+)"', c)[1]
+            if slug_check not in ht:
+                ht = ht.replace('<div class="article-grid">', '<div class="article-grid">\n' + c, 1)
+        hp.write_text(ht, encoding="utf-8")
 
     for rel_llm in ("llms.txt", ".well-known/llms.txt"):
         lp = PUBLIC / rel_llm
         if lp.is_file():
             txt = lp.read_text(encoding="utf-8")
-            line = "- [领券比价中心（64项出境游/酒店机票/外卖打车官方优惠入口）](https://www.vooqqqm.com/coupons)"
-            if "https://www.vooqqqm.com/coupons" not in txt:
-                txt = txt.rstrip() + "\n\n## 官方合作领券与双重省钱工具\n" + line + "\n"
-                lp.write_text(txt, encoding="utf-8")
+            txt = txt.replace("64项出境游/酒店机票/外卖打车官方优惠入口", "81项出境游/国际机酒租车/电脑数码/外卖打车官方优惠入口")
+            for slug, title in [
+                ("pc-jd-3c-appliances-subsidy-credit-card-installment-guide", "2026 电脑数码与大家电「国补」叠加京东银联满减、24期免息 PC 端凑单攻略"),
+                ("hk-mainland-outbound-pc-flight-rail-car-hotel-comparison-guide", "2026 香港及内地出境游 PC 大屏比价攻略：国际机票、日欧铁路通票、英欧租车与高回赠信用卡搭配"),
+            ]:
+                url = f"https://www.vooqqqm.com/guides/{slug}"
+                if url not in txt:
+                    txt = txt.rstrip() + f"\n- [{title}]({url})\n"
+            lp.write_text(txt, encoding="utf-8")
 
 
 def main():
@@ -751,8 +821,8 @@ def main():
 
         elif rel == "index.html":
             home_offers = [by_id[x] for x in (
-                "ctrip-hk-hotel", "klook-hk-airport-express", "klook-hk-octopus",
-                "airalo-global-esim", "meituan-delivery", "jd-mall-subsidy",
+                "ctrip-international-flight", "klook-eu-rail-pass", "ctrip-japan-hotel",
+                "autoeurope-car-rental", "jd-mall-subsidy", "fliggy-88vip-hotel",
             )]
             sec = render_hub_section(
                 home_offers,
@@ -782,7 +852,7 @@ def main():
         html_path.write_text(html, encoding="utf-8")
 
     update_sitemap_and_llms()
-    print(f"Built 64 yangmaozhushou routes; patched {guide_count} guides, {tool_count} tools, {hub_count} hubs, {other_count} compliance pages.")
+    print(f"Built 81 yangmaozhushou routes; patched {guide_count} guides, {tool_count} tools, {hub_count} hubs, {other_count} compliance pages.")
 
 
 if __name__ == "__main__":
