@@ -60,7 +60,7 @@ def expected_canonical(path: Path) -> str:
 def main():
     routes_js = (ROOT / "functions/cps-routes.js").read_text(encoding="utf-8")
     routes = dict(re.findall(r'"([a-z0-9-]+)":\s*"(https://[^"]+)"', routes_js))
-    assert len(routes) == 81, f"Expected 81 routes in cps-routes.js, got {len(routes)}"
+    assert len(routes) == 93, f"Expected 93 routes in cps-routes.js, got {len(routes)}"
 
     mw = (ROOT / "functions/_middleware.js").read_text(encoding="utf-8")
     assert "x-robots-tag" in mw.lower() and "noindex, nofollow" in mw.lower(), "Middleware missing X-Robots-Tag"
