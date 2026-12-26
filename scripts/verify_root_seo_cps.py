@@ -10,6 +10,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "public"
 SITE = "https://www.vooqqqm.com"
+EXPECTED_ROUTES = 110
 
 
 class DocParser(HTMLParser):
@@ -18,6 +19,10 @@ class DocParser(HTMLParser):
         self.canonicals = []
         self.robots = ""
         self.h1 = 0
+        self.footer_open = 0
+        self.footer_close = 0
+        self.aside_open = 0
+        self.aside_close = 0
         self.anchors = []
         self.nosnippet_depth = 0
         self.stack = []
@@ -36,10 +41,18 @@ class DocParser(HTMLParser):
             self.robots = (ad.get("content") or "").lower()
         elif tag == "h1":
             self.h1 += 1
+        elif tag == "footer":
+            self.footer_open += 1
+        elif tag == "aside":
+            self.aside_open += 1
         elif tag == "a":
             self.anchors.append((ad.get("href", ""), rel, self.nosnippet_depth > 0))
 
     def handle_endtag(self, tag):
+        if tag == "footer":
+            self.footer_close += 1
+        elif tag == "aside":
+            self.aside_close += 1
         for idx in range(len(self.stack) - 1, -1, -1):
             if self.stack[idx][0] == tag:
                 _, has_ns = self.stack.pop(idx)
@@ -60,7 +73,7 @@ def expected_canonical(path: Path) -> str:
 def main():
     routes_js = (ROOT / "functions/cps-routes.js").read_text(encoding="utf-8")
     routes = dict(re.findall(r'"([a-z0-9-]+)":\s*"(https://[^"]+)"', routes_js))
-    assert len(routes) == 93, f"Expected 93 routes in cps-routes.js, got {len(routes)}"
+    assert len(routes) == EXPECTED_ROUTES, f"Expected {EXPECTED_ROUTES} routes in cps-routes.js, got {len(routes)}"
 
     mw = (ROOT / "functions/_middleware.js").read_text(encoding="utf-8")
     assert "x-robots-tag" in mw.lower() and "noindex, nofollow" in mw.lower(), "Middleware missing X-Robots-Tag"
@@ -93,14 +106,16 @@ def main():
             issues.append(f"{rel}: unexpected noindex")
         if doc.h1 != 1:
             issues.append(f"{rel}: h1 count = {doc.h1}")
+        if doc.footer_open != 1 or doc.footer_close != 1:
+            issues.append(f"{rel}: unbalanced footer ({doc.footer_open}/{doc.footer_close})")
+        if doc.aside_open != doc.aside_close:
+            issues.append(f"{rel}: unbalanced aside ({doc.aside_open}/{doc.aside_close})")
         if "Google AdSense" in txt or "adsbygoogle" in txt:
             issues.append(f"{rel}: residual AdSense text/script")
 
-        # Validate JSON-LD blocks parse cleanly
         for raw_ld in re.findall(r'<script type="application/ld\+json">(.*?)</script>', txt, re.S):
             json.loads(raw_ld)
 
-        # Bank link invariant: strictly 1 link to bank.vooqqqm.com inside #mainNav
         bank_links = [h for h, _, _ in doc.anchors if urlsplit(h).hostname == "bank.vooqqqm.com"]
         if bank_links != ["https://bank.vooqqqm.com/"]:
             issues.append(f"{rel}: bank.vooqqqm.com links = {bank_links}")
@@ -125,7 +140,7 @@ def main():
             issues.append(f"{rel}: 0 CPS /go/ links mounted")
 
     if issues:
-        for i in issues[:25]:
+        for i in issues[:30]:
             print("FAIL:", i)
         raise SystemExit(f"Found {len(issues)} validation issues")
 

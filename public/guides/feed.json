@@ -2,8 +2,8 @@
   "site": "羊毛助手指南站",
   "url": "https://www.vooqqqm.com/",
   "companionDealsSite": "https://bank.vooqqqm.com/",
-  "updatedAt": "2026-12-16",
-  "totalGuides": 57,
+  "updatedAt": "2026-12-26",
+  "totalGuides": 64,
   "tools": [
     {
       "name": "香港熱門信用卡簽賬回贈對比計算器",
@@ -27,6 +27,129 @@
     }
   ],
   "guides": [
+    {
+      "slug": "southeast-asia-thailand-singapore-korea-transit-card-esim-guide",
+      "url": "https://www.vooqqqm.com/guides/southeast-asia-thailand-singapore-korea-transit-card-esim-guide",
+      "category": "travel",
+      "categoryName": "出境旅行与退税",
+      "title": "2026 日韩新泰台自由行必买交通卡、机场快线与门票省钱总表：Skyliner / AREX / 兔子卡 / 悠游卡与 eSIM 比价",
+      "summary": "汇总香港、台湾、海外华人及内地出境自由行五大热门目的地（日本东京大阪、韩国首尔、新加坡、泰国曼谷、台湾台北）落地交通卡、机场快线电子票、环球影城快通及多国 eSIM 线上比价与零外币手续费信用卡叠加攻略。",
+      "keywords": [
+        "东京Skyliner优惠",
+        "大阪环球影城USJ门票快通",
+        "首尔仁川机场快线AREX",
+        "新加坡环球影城门票优惠",
+        "曼谷BTS兔子卡Rabbit Card",
+        "台湾桃园机场捷运悠游卡",
+        "出境游eSIM对比"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "hk-to-macau-ferry-turbojet-cotai-bridge-bus-discount-guide",
+      "url": "https://www.vooqqqm.com/guides/hk-to-macau-ferry-turbojet-cotai-bridge-bus-discount-guide",
+      "category": "cross-border",
+      "categoryName": "港澳与跨境支付",
+      "title": "2026 香港往返澳门交通省钱全攻略：金光飞航 vs 喷射飞航船票优惠、港珠澳大桥金巴与高回赠信用卡对比",
+      "summary": "全面对比 2026 香港去澳门三大交通方式（金光飞航、喷射飞航高速客轮、港珠澳大桥穿梭巴士金巴及跨境直通巴士）：去威尼斯人选氹仔码头还是外港码头？如何在线买打折电子船票并叠加港卡 4%-6% 网购回赠与澳门发财车 0 元换乘。",
+      "keywords": [
+        "香港去澳门怎么走最方便",
+        "金光飞航优惠",
+        "喷射飞航优惠",
+        "港澳船票哪里买便宜",
+        "氹仔码头和外港码头区别",
+        "港珠澳大桥金巴八达通",
+        "澳门发财车攻略"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "overseas-chinese-visit-china-esim-wechat-alipay-train-guide",
+      "url": "https://www.vooqqqm.com/guides/overseas-chinese-visit-china-esim-wechat-alipay-train-guide",
+      "category": "cross-border",
+      "categoryName": "港澳与跨境支付",
+      "title": "2026 海外华人回国与港澳台外籍入境中国省钱攻略：免翻墙 5G 漫游 eSIM、外卡绑微信支付宝免 3% 手续费与高铁订票",
+      "summary": "专为海外华人、留学生、港澳台及外籍旅客入境中国内地整理：对比 Klook/Airalo/Yesim 自带漫游直连 WhatsApp·Google 的免实名 5G eSIM、海外 Visa/Mastercard 绑定微信支付与支付宝单笔 200 元免 3% 手续费拆单技巧，以及护照在线预订中国高铁票攻略。",
+      "keywords": [
+        "海外华人回国上网",
+        "回国免翻墙eSIM推荐",
+        "中国内地5G漫游eSIM",
+        "外国信用卡绑微信支付宝手续费",
+        "外卡微信支付200元免手续费",
+        "海外护照买中国高铁票",
+        "China eSIM WhatsApp Google"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "worldfirst-cross-border-multi-currency-account-setup-guide",
+      "url": "https://www.vooqqqm.com/guides/worldfirst-cross-border-multi-currency-account-setup-guide",
+      "category": "cross-border",
+      "categoryName": "港澳与跨境支付",
+      "title": "2026 万里汇（WorldFirst）开户避坑指南：数娱出海开发者 vs 跨境电商账号怎么选？附海外美金港币结汇提现支付宝教程",
+      "summary": "详解蚂蚁集团旗下万里汇（WorldFirst）注册时“跨境电商、外贸B2B、数娱出海开发者、海外主体”四大账户类型的真实区别：一张身份证限开一户怎么选不踩坑？如何免赴港开卡直接收取海外广告联盟、App Store、Google Play 及亚马逊美金港币并秒提个人支付宝。",
+      "keywords": [
+        "万里汇注册选哪个",
+        "万里汇数娱出海开发者账号",
+        "万里汇个人身份证开户",
+        "海外广告联盟怎么收美金",
+        "WorldFirst提现支付宝手续费",
+        "跨境电商收款平台对比"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "aliyun-tencent-cloud-server-ai-agent-new-user-deals-2026",
+      "url": "https://www.vooqqqm.com/guides/aliyun-tencent-cloud-server-ai-agent-new-user-deals-2026",
+      "category": "tools-literacy",
+      "categoryName": "消费规划与计算工具",
+      "title": "2026 阿里云与腾讯云服务器新客羊毛汇总：68/99元轻量主机、香港免备案节点与 OpenClaw / AI 大模型算力包对比",
+      "summary": "汇总 2026 年阿里云云小站、腾讯云国内站与腾讯云国际站（香港/新加坡/东京免备案 $1.68/月起）新客首购特惠：对比轻量应用服务器、一键部署 OpenClaw AI 智能体、百炼大模型 TokenPlan 与 CloudBase 半年卡，附港卡与支付宝微信叠加支付攻略。",
+      "keywords": [
+        "阿里云新客优惠",
+        "腾讯云轻量服务器优惠",
+        "香港免备案云服务器推荐",
+        "OpenClaw云服务器部署",
+        "阿里云百炼TokenPlan",
+        "腾讯云国际站绑什么卡",
+        "学生服务器68元一年"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "hk-mainland-outbound-pc-flight-rail-car-hotel-comparison-guide",
+      "url": "https://www.vooqqqm.com/guides/hk-mainland-outbound-pc-flight-rail-car-hotel-comparison-guide",
+      "category": "travel",
+      "categoryName": "出境旅行与退税",
+      "title": "2026 香港及内地出境游 PC 大屏比价攻略：国际机票、日欧铁路通票、英欧租车与高回赠信用卡搭配",
+      "summary": "专为习惯在电脑端（PC）规划全家出境自由行的香港与内地旅客整理：涵盖国际联程机票、Klook 欧洲铁路通票 Eurail 与台湾高铁85折、AutoEurope 英国欧洲租车、邮轮选舱及高回赠信用卡结算策略。",
+      "keywords": [
+        "欧洲铁路通票Eurail香港",
+        "英国租车比价信用卡",
+        "日本酒店比价信用卡回赠",
+        "台湾高铁85折Klook",
+        "国际机票比价攻略",
+        "邮轮阳台房选舱攻略"
+      ],
+      "updatedAt": "2026-12-26"
+    },
+    {
+      "slug": "pc-jd-3c-appliances-subsidy-credit-card-installment-guide",
+      "url": "https://www.vooqqqm.com/guides/pc-jd-3c-appliances-subsidy-credit-card-installment-guide",
+      "category": "cards",
+      "categoryName": "信用卡与支付攻略",
+      "title": "2026 电脑数码与大家电「国补」叠加京东银联满减、24期免息 PC 端凑单攻略",
+      "summary": "详解在电脑（PC端）选购笔记本电脑、显示器、NAS 硬盘、手机与大家电时，如何按顺序叠加国家以旧换新补贴（最高20%）、京东超级补贴券、云闪付银行卡满减与24期免息分期。",
+      "keywords": [
+        "电脑国补怎么领",
+        "京东电脑数码满减",
+        "买电脑信用卡24期免息",
+        "京东国补叠加银联优惠",
+        "笔记本电脑凑单攻略",
+        "大家电以旧换新补贴"
+      ],
+      "updatedAt": "2026-12-26"
+    },
     {
       "slug": "boc-chill-card-cashback-guide",
       "url": "https://www.vooqqqm.com/guides/boc-chill-card-cashback-guide",
