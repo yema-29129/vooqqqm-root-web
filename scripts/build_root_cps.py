@@ -17,18 +17,6 @@ CHANNEL = "yangmaozhushou"
 REL = 'rel="sponsored nofollow noopener"'
 EXPECTED_TOTAL = 110
 
-TP_DRIVE_SCRIPT = """  <!-- tp-drive-start -->
-  <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-    (function () {
-        var script = document.createElement("script");
-        script.async = 1;
-        script.setAttribute("data-cmp-ab","2");
-        script.src = 'https://emrldtp.cc/NjA3NjE2.js?t=607616';
-        document.head.appendChild(script);
-    })();
-  </script>
-  <!-- tp-drive-end -->"""
-
 # Travelpayouts links generated under Project source=607616 (羊毛助手主站 vooqqqm.com) with Sub ID = yangmaozhushou
 TP_MAIN_LINKS = {
     "airalo-hong-kong-esim": "https://airalo.tpk.mx/3lKF0U1f",
@@ -403,7 +391,6 @@ def render_hub_section(matched, title, subtitle):
 
 def patch_common_chrome(html, active_coupons=False):
     html = re.sub(r'\s*<!-- tp-drive-start -->.*?<!-- tp-drive-end -->', '', html, flags=re.S)
-    html = html.replace("</head>", TP_DRIVE_SCRIPT + "\n</head>", 1)
 
     # 1. Bump CSS & JS cache-busting query string
     html = re.sub(r'/assets/root-style\.css(?:\?v=[^"]*)?', f'/assets/root-style.css?v={ASSET_VER}', html)
@@ -482,7 +469,6 @@ def update_compliance_pages():
             "          <li><strong>本地偏好存储（localStorage）</strong>：仅用于在您的设备本地记住底栏隐私提示的确认状态，不包含任何跨站追踪标识符。</li>\n"
             "          <li><strong>第一方轻量匿名访问统计</strong>：本站使用自托管于同主域下的轻量统计脚本（<code>yunmai.vooqqqm.com</code>）统计页面整体浏览量与来源引荐域名，不采集个人身份信息，亦不向第三方出售数据。</li>\n"
             "          <li><strong>官方联盟合作领券跳转（<code>/go/*</code>）</strong>：当您主动点击本站标注为“叠加领券 / 领券中心”的合作优惠入口时，浏览器将通过 HTTP 302 跳转至对应目标商户（如 Klook、KKday、Airalo、携程、飞猪、美团、京东、滴滴、阿里云、腾讯云、万里汇等官方页面）。跳转后目标商户可能会依据其自身隐私政策使用归因参数或 Cookie 以确认优惠券发放及订单结算，该过程不会向本站回传您的姓名、手机号或支付账户信息。</li>\n"
-            "          <li><strong>Travelpayouts Drive</strong>：本站加载来自 <code>emrldtp.cc</code> 的脚本，用于智能出行推荐和合作链接识别。该脚本不采集本站用户的姓名或支付隐私信息。</li>\n"
             "        </ul>\n"
             "        <h2>三、Cookie 偏好管理与外部链接边界</h2>"
         ),
@@ -624,7 +610,6 @@ def build_coupons_page(offers):
   <link rel="stylesheet" href="/assets/root-style.css?v={ASSET_VER}">
   <script type="application/ld+json">{json.dumps(ld_graph, ensure_ascii=False)}</script>
   <script defer src="https://yunmai.vooqqqm.com/s.js"></script>
-{TP_DRIVE_SCRIPT}
 </head>
 <body>
   <div class="top-notice">

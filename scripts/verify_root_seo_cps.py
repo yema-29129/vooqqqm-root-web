@@ -93,11 +93,13 @@ def main():
     go_total = 0
 
     for hp in sorted(PUBLIC.rglob("*.html")):
-        if hp.name in skip or hp.name.startswith("._"):
+        if hp.name.startswith("._"):
             continue
         rel = hp.relative_to(PUBLIC).as_posix()
         txt = hp.read_text(encoding="utf-8")
-        assert txt.count("https://emrldtp.cc/NjA3NjE2.js?t=607616") == 1, f"{rel}: expected exactly one Travelpayouts Drive script"
+        assert "emrldtp.cc" not in txt, f"{rel}: unexpected Travelpayouts Drive reference"
+        if hp.name in skip:
+            continue
         doc = DocParser(txt)
 
         exp = expected_canonical(hp)
