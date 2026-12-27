@@ -71,18 +71,59 @@
     });
   }
 
-  // Cookie preference bar
-  var KEY = "vooqqqm_cookie_pref_v1";
+  // The old "continue" prompt did not cover third-party analytics.
+  var KEY = "vooqqqm_cookie_pref_v2";
+  var GA_ID = "G-W62XN9LZBK";
   var bar = document.getElementById("cookieBar");
-  function hideBar() { if (bar) bar.classList.remove("visible"); }
-  if (bar && !localStorage.getItem(KEY)) {
-    bar.classList.add("visible");
+  var preference;
+  try {
+    preference = localStorage.getItem(KEY);
+    if (!preference && localStorage.getItem("vooqqqm_cookie_pref_v1") === "necessary") {
+      preference = "necessary";
+    }
+  } catch (_) { /* Storage may be blocked. Default to necessary only. */ }
+
+  function addScript(url) {
+    var script = document.createElement("script");
+    script.async = true;
+    script.src = url;
+    document.head.appendChild(script);
   }
+
+  function enableAnalytics() {
+    if (window.rootAnalyticsStarted || !/^(www\.)?vooqqqm\.com$/.test(location.hostname)) return;
+    window.rootAnalyticsStarted = true;
+    window._hmt = window._hmt || [];
+    addScript("https://hm.baidu.com/hm.js?e83e4ecfc10a94db709a838646f0fd09");
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag("js", new Date());
+    window.gtag("config", GA_ID, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false
+    });
+    addScript("https://www.googletagmanager.com/gtag/js?id=" + GA_ID);
+  }
+
+  function choose(value) {
+    try { localStorage.setItem(KEY, value); } catch (_) { /* This page only. */ }
+    if (bar) bar.classList.remove("visible");
+    if (value === "all") {
+      enableAnalytics();
+    } else if (window.rootAnalyticsStarted) {
+      window["ga-disable-" + GA_ID] = true;
+      window._hmt.push(["_setAutoPageview", false]);
+      location.reload();
+    }
+  }
+
+  if (preference === "all") enableAnalytics();
+  else if (bar && preference !== "necessary") bar.classList.add("visible");
   var btnAccept = document.getElementById("cookieAcceptBtn");
   var btnNecessary = document.getElementById("cookieNecessaryBtn");
   var btnReopen = document.getElementById("openCookieSettings");
-  if (btnAccept) btnAccept.addEventListener("click", function () { localStorage.setItem(KEY, "all"); hideBar(); });
-  if (btnNecessary) btnNecessary.addEventListener("click", function () { localStorage.setItem(KEY, "necessary"); hideBar(); });
+  if (btnAccept) btnAccept.addEventListener("click", function () { choose("all"); });
+  if (btnNecessary) btnNecessary.addEventListener("click", function () { choose("necessary"); });
   if (btnReopen && bar) {
     btnReopen.addEventListener("click", function (e) { e.preventDefault(); bar.classList.add("visible"); });
   }

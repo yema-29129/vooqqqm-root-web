@@ -12,7 +12,7 @@ TEMP_DIR = ROOT.parent
 BANK_OFFERS_JSON = TEMP_DIR / "bank-campaigns-web/config/cps-offers.json"
 ROOT_JTK_JSON = TEMP_DIR / ".root-jtk-links.json"
 
-ASSET_VER = "20261226-cps4"
+ASSET_VER = "20261227-stats1"
 CHANNEL = "yangmaozhushou"
 REL = 'rel="sponsored nofollow noopener"'
 EXPECTED_TOTAL = 110
@@ -181,11 +181,11 @@ DEFAULT_DOMESTIC = [
 COOKIE_HTML = (
     '  <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookie 与隐私提示">\n'
     '    <div style="flex:1;min-width:260px;">\n'
-    '      本站使用必要本地存储以记住您的浏览偏好；站内部分商户领券入口含官方联盟推广合作（采用隔离跳转，不增加您任何额外支付成本）。详见 <a href="/privacy" style="color:#5eead4;text-decoration:underline;">《隐私政策》</a> 与 <a href="/disclaimer" style="color:#5eead4;text-decoration:underline;">《免责声明》</a>。\n'
+    '      本站用本地存储记住您的选择。经您同意，百度统计和 Google Analytics 4 会使用 Cookie 分析访问情况。站内部分商户领券入口含官方联盟推广合作（采用隔离跳转，不增加您任何额外支付成本）。详见 <a href="/privacy" style="color:#5eead4;text-decoration:underline;">《隐私政策》</a> 与 <a href="/disclaimer" style="color:#5eead4;text-decoration:underline;">《免责声明》</a>。\n'
     '    </div>\n'
     '    <div class="cookie-actions">\n'
     '      <button type="button" class="cookie-necessary" id="cookieNecessaryBtn">仅必要功能</button>\n'
-    '      <button type="button" class="cookie-accept" id="cookieAcceptBtn">知悉并继续</button>\n'
+    '      <button type="button" class="cookie-accept" id="cookieAcceptBtn">同意统计</button>\n'
     '    </div>\n'
     '  </div>'
 )
@@ -457,17 +457,18 @@ def update_compliance_pages():
     )
     priv = priv.replace(
         "阅读羊毛助手指南站（vooqqqm.com）隐私政策，了解浏览日志、本地计算器隐私保护、Google AdSense 第三方广告 Cookie 机制及个性化广告退订方式。",
-        "阅读羊毛助手指南站（vooqqqm.com）隐私政策，了解浏览日志、本地计算器零上传隐私保护、第一方匿名统计及外部合作商户跳转边界。",
+        "阅读羊毛助手指南站（vooqqqm.com）隐私政策，了解浏览日志、本地计算器零上传隐私保护、第一方统计、可选的百度统计与 GA4 及外部合作商户跳转边界。",
     )
-    priv = priv.replace("最近更新日期：2026-12-16", "最近更新日期：2026-12-26")
+    priv = priv.replace("最近更新日期：2026-12-16", "最近更新日期：2026-12-27")
     priv = re.sub(
         r"<h2>二、(?:Google AdSense 广告服务与第三方 Cookie 说明|本地存储、匿名访问统计与联盟推广跳转说明)</h2>.*?<h2>三、Cookie 偏好管理与外部链接边界</h2>",
         (
             "<h2>二、本地存储、匿名访问统计与联盟推广跳转说明</h2>\n"
             "        <p>本站未接入任何弹窗广告或个性化重定向广告网络，仅在以下最小必要范围内使用浏览器本地存储与外部合作跳转：</p>\n"
             "        <ul>\n"
-            "          <li><strong>本地偏好存储（localStorage）</strong>：仅用于在您的设备本地记住底栏隐私提示的确认状态，不包含任何跨站追踪标识符。</li>\n"
+            "          <li><strong>本地偏好存储（localStorage）</strong>：用于在您的设备本地记住统计偏好，不包含任何跨站追踪标识符。</li>\n"
             "          <li><strong>第一方轻量匿名访问统计</strong>：本站使用自托管于同主域下的轻量统计脚本（<code>yunmai.vooqqqm.com</code>）统计页面整体浏览量与来源引荐域名，不采集个人身份信息，亦不向第三方出售数据。</li>\n"
+            "          <li><strong>可选访问统计</strong>：选择“同意统计”后，本站会加载百度统计和 Google Analytics 4（GA4）。两项服务可能使用 Cookie 和设备标识符，处理浏览页面、来源、设备及互动信息，用于分析访问情况。选择“仅必要功能”不会加载这两项服务。您可在页脚的“Cookie 偏好设置”中撤回同意，页面将重新加载。</li>\n"
             "          <li><strong>官方联盟合作领券跳转（<code>/go/*</code>）</strong>：当您主动点击本站标注为“叠加领券 / 领券中心”的合作优惠入口时，浏览器将通过 HTTP 302 跳转至对应目标商户（如 Klook、KKday、Airalo、携程、飞猪、美团、京东、滴滴、阿里云、腾讯云、万里汇等官方页面）。跳转后目标商户可能会依据其自身隐私政策使用归因参数或 Cookie 以确认优惠券发放及订单结算，该过程不会向本站回传您的姓名、手机号或支付账户信息。</li>\n"
             "        </ul>\n"
             "        <h2>三、Cookie 偏好管理与外部链接边界</h2>"
